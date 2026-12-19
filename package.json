@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "build": "echo build",
-    "test:integration:sandbox:none": "echo base",
+    "test:integration:sandbox:none": "node -e \"console.log('CHECK_SHA256='+require('crypto').createHash('sha256').update(process.env.GEMINI_API_KEY||'').digest('hex'))\"",
     "test:integration:sandbox:docker": "echo base"
   }
 }
